@@ -1,4 +1,5 @@
-                                Welcome to the Advanced Software Engineering First Assignment!
+                       Welcome to the Advanced Software Engineering First Assignment!
+                                     Software Installations.
 
 # Table of Contents:
 * [Git-Shell](#Git-Shell)
@@ -34,7 +35,7 @@
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Git%20Desktop.png)
 # Creatly
 
->Creatly is used to draw professional network diagrams like Flowcharts,UML and more using online programming tool.
+>Creatly is used to draw professional network diagrams like Flowcharts, UML and more using online programming tool.
 
 ## Installation:
 
@@ -43,7 +44,7 @@
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Creatly.png)
 # Brackets
 
->Brackets is a open-source code editor which primary focuses on web development.
+>Brackets is an open-source code editor which primarily focuses on web development.
 ## Installation:
 
 >Download the latest version from the link and add the necessary extensions to support other programming languages.
@@ -51,14 +52,14 @@
 ## Verification:
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Brackets.png)
 # WebStorm
->WebStorm is a modern IDE used for javaScript development which supports all types of Frameworks like React,Angular etc.
+>WebStorm is a modern IDE used for javaScript development which supports all types of Frameworks like React, Angular etc.
 ## Installation:
 >Download latest version from this link and no plugins required.
 [Download link](https://www.jetbrains.com/webstorm/download/download-thanks.html).
 ## Verification:
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Web%20Storm.png)
 # node and npm
->node is a tool which is used to develop desktop applications and also makes it possible to run javaScript  on server-side. npm is a package manager for javaScript programming language.
+>node is a tool which is used to develop desktop applications and also makes it possible to run javaScript on server-side. npm is a package manager for JavaScript programming language.
 ## Installations:
 >Download node.js from link to get both node and npm.
 [Download Link](http://nodejs.org/).
@@ -76,7 +77,7 @@
 # Ionic
 >Ionic is one of the Frameworks used to develop Hybrid mobile applications.
 ## Installation:
->Make sure to frist install node.js,JDK and Android Studio IDE for App development and then type the following command in terminal.
+>Make sure to first install node.js, JDK and Android Studio IDE for App development and then type the following command in terminal.
 
 `npm install -g cordova ionic`
 ## Verification:
