@@ -4,6 +4,7 @@
 # Table of Contents:
 * [Git-Shell](#Git-Shell)
 * [Git-Desktop](#Git-Desktop)
+* [Zen-Hub](#Zen-Hub)
 * [Creatly](#Creatly)
 * [Brackets](#Brackets)
 * [WebStorm](#WebStorm)
@@ -39,6 +40,18 @@
 ## Verification:
 
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Git%20Desktop.png)
+
+# Zen-Hub
+
+## Installation:
+
+>Download latest version of Zen-Hub from this link and install it. 
+
+>[Download link](https://www.zenhub.com/)
+
+## Verification:
+
+![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Zen-Hub.PNG)
 
 # Creatly
 
