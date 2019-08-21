@@ -1,5 +1,5 @@
                        Welcome to the Advanced Software Engineering First Assignment!
-                                     Software Installations.
+                                       Software Installations.
 
 # Table of Contents:
 * [Git-Shell](#Git-Shell)
@@ -27,21 +27,32 @@
  `git --version`
 
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Git.png)
+
 # Git-Desktop
+
 ## Installation:
+
 >Download latest version of Git Desktop from this link and install it. 
+
 >[Download link](https://central.github.com/deployments/desktop/desktop/latest/win32)
+
 ## Verification:
+
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Git%20Desktop.png)
+
 # Creatly
 
 >Creatly is used to draw professional network diagrams like Flowcharts, UML and more using online programming tool.
 
 ## Installation:
 
+
 >Signup to get trial version to draw UML diagrams.
+
 ## Verification:
+
 ![](https://github.com/Nagu34/C5551_lab_assignments/blob/master/lab1/Documentation/Creatly.png)
+
 # Brackets
 
 >Brackets is an open-source code editor which primarily focuses on web development.
